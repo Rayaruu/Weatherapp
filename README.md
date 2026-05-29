@@ -1,6 +1,7 @@
 # Weather App
 A CLI weather app built with Python. An Internship project I learnt.
 Shows current weather for any city using the OpenWeatherMap API.
+Intern ID: CITS1647
 
 ## How to run
 1. Clone the repo
